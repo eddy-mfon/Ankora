@@ -1,0 +1,11 @@
+{
+  "name": "Ankora - From Seed to Sale",
+  "description": "An intelligent farming companion that guides users from planting to harvest and marketplace distribution.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
